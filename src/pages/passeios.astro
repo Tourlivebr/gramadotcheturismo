@@ -43,6 +43,24 @@ const passeios = [
     tags: ["Ida e volta", "Nativitaten"]
   },
   {
+    id: 8,
+    titulo: "Lumni Transporte",
+    subtitulo: "Translado para a experiência Lumni",
+    categoria: "TRANSFER",
+    imagem: "/images/lumini.webp",
+    avaliacao: 4.8,
+    totalAvaliacoes: 18,
+    slug: "lumni-transporte",
+    duracao: "Flexível",
+    price1: 200,
+    label1: "1 a 4 pessoas",
+    price2: 300,
+    label2: "5 a 6 pessoas",
+    observacao: "Tarifa especial válida somente em 25/12 e 01/01/27: até 4 pessoas R$ 279,00 | de 5 a 6 pessoas R$ 329,00.",
+    whatsappText: "Olá! Quero reservar o Transporte Lumni.",
+    tags: ["Buscamos e deixamos no hotel", "Carro executivo com ar", "Experiência Lumni"]
+  },
+  {
     id: 1,
     titulo: "Transfer IDA e VOLTA • Porto Alegre / Gramado ou Canela",
     subtitulo: "Translado executivo de ida e volta entre Porto Alegre e Gramado/Canela",
@@ -160,23 +178,6 @@ const passeios = [
     label2: "5 a 6 pessoas",
     whatsappText: "Olá! Quero reservar o City Tour de Nova Petrópolis.",
     tags: ["Roteiro completo", "Nova Petrópolis", "Motorista / Guia"]
-  },
-  {
-    id: 8,
-    titulo: "Lumni Transporte",
-    subtitulo: "Translado para a experiência Lumni",
-    categoria: "TRANSFER",
-    imagem: "/images/lumini.webp",
-    avaliacao: 4.8,
-    totalAvaliacoes: 18,
-    slug: "lumni-transporte",
-    duracao: "Flexível",
-    price1: 200,
-    label1: "1 a 4 pessoas",
-    price2: 300,
-    label2: "5 a 6 pessoas",
-    whatsappText: "Olá! Quero reservar o Transporte Lumni.",
-    tags: ["Buscamos e deixamos no hotel", "Carro executivo com ar", "Experiência Lumni"]
   },
   {
     id: 9,
@@ -320,6 +321,12 @@ const passeios = [
                 <p class="text-gray-600 dark:text-gray-400 text-lg lg:text-base leading-relaxed line-clamp-2 flex-1">
                   {passeio.subtitulo}
                 </p>
+
+                {passeio.observacao && (
+                  <p class="text-sm font-medium text-amber-800 dark:text-amber-200 bg-amber-50 dark:bg-amber-900/20 rounded-lg px-3 py-2">
+                    {passeio.observacao}
+                  </p>
+                )}
                 
                 <div class="flex flex-wrap gap-2 mt-2 mb-2">
                   {passeio.tags && passeio.tags.slice(0, 2).map(tag => (
