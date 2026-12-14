@@ -30,6 +30,20 @@ const passeiosReceptivo = [
     whatsappText: "Olá! Quero reservar o Transporte para o Nativitaten, ida e volta."
   },
   {
+    id: 8,
+    title: "Lumni Transporte",
+    subtitle: "Translado para a experiência Lumni",
+    category: "TRANSFER",
+    image: "/images/lumini.webp",
+    price1: 200,
+    label1: "1 a 4 pessoas",
+    price2: 300,
+    label2: "5 a 6 pessoas",
+    observacao: "Tarifa especial: até 4 pessoas R$ 279,00 | 5 a 6 pessoas R$ 329,00. Válida somente em 25/12 e 01/01/27.",
+    slug: "lumni-transporte",
+    whatsappText: "Olá! Quero reservar o Transporte Lumni."
+  },
+  {
     id: 1,
     title: "Transfer IDA e VOLTA • Porto Alegre / Gramado ou Canela",
     subtitle: "Translado executivo de ida e volta entre Porto Alegre e Gramado/Canela",
@@ -121,19 +135,6 @@ const passeiosReceptivo = [
     whatsappText: "Olá! Quero reservar o City Tour de Nova Petrópolis."
   },
   {
-    id: 8,
-    title: "Lumni Transporte",
-    subtitle: "Translado para a experiência Lumni",
-    category: "TRANSFER",
-    image: "/images/lumini.webp",
-    price1: 200,
-    label1: "1 a 4 pessoas",
-    price2: 300,
-    label2: "5 a 6 pessoas",
-    slug: "lumni-transporte",
-    whatsappText: "Olá! Quero reservar o Transporte Lumni."
-  },
-  {
     id: 9,
     title: "Trem Maria Fumaça",
     subtitle: "Passeio de Maria Fumaça pela Serra Gaúcha",
@@ -217,6 +218,13 @@ const passeiosReceptivo = [
                         </p>
                       </div>
                     </div>
+
+                    {passeio.observacao && (
+                      <p class="text-center text-xs leading-relaxed text-gray-500 dark:text-gray-400">
+                        <span class="font-semibold">Tarifa especial (25/12 e 01/01/27):</span>{" "}
+                        até 4 pessoas R$ 279,00 · 5 a 6 pessoas R$ 329,00
+                      </p>
+                    )}
 
                     <a 
                       href={passeio.reservaUrl || `/passeio/${passeio.slug}`}
